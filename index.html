@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Guardian - Phishing Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="main-container">
+        <!-- Header Section -->
+        <header class="app-header">
+            <h1>Cyber Guardian 🛡️</h1>
+            <p>Advanced Phishing Detection</p>
+        </header>
+
+        <!-- Input Section -->
+        <section class="card input-card">
+            <textarea id="email-input" placeholder="Paste email content here, or upload a file below..."></textarea>
+            <div class="actions-toolbar">
+                <div class="upload-group">
+                    <input type="file" id="file-input" accept=".txt,.pdf,.doc,.docx" style="display: none;">
+                    <button id="upload-label-button" title="Upload a file">📤 Tải tệp lên</button>
+                    <span id="file-name">Chưa có tệp nào được chọn</span>
+                </div>
+                <button id="analyze-button" disabled title="Analyze the text">🔍 Phân tích</button>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result-section" class="card result-card hidden">
+            <div id="loading-spinner" class="loading hidden">
+                <div class="spinner"></div>
+                <span>Analyzing... Please wait.</span>
+            </div>
+            
+            <div id="verdict-box" class="verdict">
+                <h3 id="verdict-title"></h3>
+                <p id="verdict-text"></p>
+            </div>
+
+            <div class="explanation-box">
+                <h4>Analysis Details:</h4>
+                <p id="explanation-content"></p>
+                <div id="highlighted-email" class="highlight-area"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
