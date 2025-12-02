@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
             loadingSpinner.classList.remove('hidden');
         } else {
             analyzeButton.disabled = (inputElement.value.trim().length === 0);
-            analyzeButton.innerHTML = `🔍 Phân tích`;
+            analyzeButton.innerHTML = `Phân tích`;
             loadingSpinner.classList.add('hidden');
         }
     }
@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
             verdictText.textContent = `Confidence: ${confidence || 'Medium'}`;
         } else {
             verdictBox.classList.add('safe');
-            verdictTitle.textContent = '✅ LIKELY SAFE';
+            verdictTitle.innerHTML = `<svg class="verdict-icon" width="24" height="24"><use href="#icon-safe"></use></svg> LIKELY SAFE`;
             verdictText.textContent = `Confidence: ${confidence || 'Medium'}`;
         }
 

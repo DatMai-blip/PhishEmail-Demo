@@ -1,0 +1,8 @@
+.app-header {
+    text-align: center;
+    padding: 10px 0;
+    /* Make header text pop against the potentially busy background */
+    background: rgba(10, 25, 47, 0.5);
+    border-radius: var(--border-radius);
+    border: 1px solid rgba(0, 170, 255, 0.3);
+}
