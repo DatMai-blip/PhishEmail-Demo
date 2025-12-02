@@ -199,9 +199,42 @@ button {
     color: var(--phish-color);
 }
 
+.explanation-box {
+    line-height: 1.6;
+}
+
 .explanation-box h4 {
     color: var(--primary-color);
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.explanation-box #explanation-content {
+    margin-bottom: 20px;
+}
+
+.explanation-box #explanation-content > div {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.explanation-box #explanation-content strong {
+    color: var(--primary-color);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.explanation-box #explanation-content ul {
+    margin: 8px 0;
+    padding-left: 25px;
+    color: var(--text-color);
+}
+
+.explanation-box #explanation-content ul li {
+    margin-bottom: 6px;
 }
 
 .highlight-area {
