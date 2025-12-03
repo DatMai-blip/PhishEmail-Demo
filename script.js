@@ -211,7 +211,11 @@ document.addEventListener('DOMContentLoaded', () => {
         let explanationHTML = '';
         
         if (detailedAnalysis) {
-            explanationHTML += `<div style="margin-bottom: 15px;"><strong>📊 Phân tích chi tiết:</strong><br>${detailedAnalysis}</div>`;
+            // Xử lý markdown từ Gemini: chuyển **text** thành <strong>text</strong>
+            let formattedAnalysis = detailedAnalysis
+                .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>') // **bold** -> <strong>bold</strong>
+                .replace(/\n/g, '<br>'); // Xuống dòng
+            explanationHTML += `<div style="margin-bottom: 15px;"><strong>📊 Phân tích chi tiết:</strong><br><br>${formattedAnalysis}</div>`;
         }
         
         if (Array.isArray(keywords) && keywords.length > 0) {
