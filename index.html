@@ -10,11 +10,52 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- SVG Definitions (hidden) -->
+    <svg style="display: none;" aria-hidden="true">
+        <symbol id="icon-safe" viewBox="0 0 24 24">
+            <title>Safe</title>
+            <!-- Background circle -->
+            <circle cx="12" cy="12" r="10" fill="#0A1A2F"/>
+            <!-- Check mark -->
+            <path d="M8 12l3 3 5-5" fill="none" stroke="#00FF41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+
 
     <main class="main-container">
-        <!-- Header Section -->
+        <!-- Header Section --> 
         <header class="app-header">
-            <h1>Cyber Guardian 🛡️</h1>
+            <h1>
+                <span class="logo" style="display:inline-block; vertical-align:middle; margin-left:6px;">
+                    <svg role="img" aria-label="Cyber Guardian logo" width="36" height="36" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                        <title>Cyber Guardian</title>
+                        <!-- Shield background - left blue, right orange -->
+                        <defs>
+                            <linearGradient id="g-left" x1="0" x2="1">
+                                <stop offset="0" stop-color="#00aeff"/>
+                                <stop offset="1" stop-color="#0090e6"/>
+                            </linearGradient>
+                            <linearGradient id="g-right" x1="0" x2="1">
+                                <stop offset="0" stop-color="#00aeff"/>
+                                <!-- <stop offset="1" stop-color="#ff8a2b"/> -->
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Shield shape split in two halves -->
+                        <path d="M12 2 L4 6 v6 c0 5.5 4.5 9.8 8 10 3.5-0.2 8-4.5 8-10V6 L12 2z" fill="url(#g-left)"/>
+                        <path d="M12 2 L20 6 v6 c0 5.5-4.5 9.8-8 10V2z" fill="url(#g-right)"/>
+
+                        <!-- Inner white check mark -->
+                        <path d="M9.2 12.2l1.6 1.6 3.8-4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+                        <!-- Subtle outline -->
+                        <path d="M12 2 L4 6 v6 c0 5.5 4.5 9.8 8 10 3.5-0.2 8-4.5 8-10V6 L12 2z" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="0.6"/>
+                    </svg>
+                </span>
+                <span style="color:#00aeff; font-weight:800;">Cyber</span>
+                <span style="color:#e73ce4; font-weight:800; margin-left:0px;">GUARDIAN</span>
+                
+            </h1>
             <p>Advanced Phishing Detection</p>
         </header>
 
@@ -24,10 +65,16 @@
             <div class="actions-toolbar">
                 <div class="upload-group">
                     <input type="file" id="file-input" accept=".txt,.pdf,.doc,.docx" style="display: none;">
-                    <button id="upload-label-button" title="Upload a file">📤 Tải tệp lên</button>
+                    <button id="upload-label-button" title="Upload a file"> Tải tệp lên</button>
                     <span id="file-name">Chưa có tệp nào được chọn</span>
                 </div>
-                <button id="analyze-button" disabled title="Analyze the text">🔍 Phân tích</button>
+                <button id="analyze-button" disabled title="Analyze the text">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle; margin-right: 5px;">
+                        <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Phân tích
+                </button>
             </div>
         </section>
 

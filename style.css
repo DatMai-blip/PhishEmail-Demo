@@ -14,7 +14,7 @@
 body {
     font-family: var(--font-family);
     background-color: var(--dark-bg);
-    background-image: url('public/technology-digital-data-network-connection-and-cyber-security-concept-social-network-connections-global-network-5g-high-speed-internet-connection-data-analysis-abstract-background-photo.jpg');
+    background-image: url('public/Blue Modern Futuristic Cyber Security Presentation.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -49,11 +49,12 @@ body {
 /* --- Header --- */
 .app-header {
     text-align: center;
-    padding: 10px 0;
-    /* Make header text pop against the potentially busy background */
-    background: rgba(10, 25, 47, 0.5);
-    border-radius: var(--border-radius);
-    border: 1px solid rgba(0, 170, 255, 0.3);
+    padding: 0;
+    /* Make header transparent and show only text */
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 }
 
 .app-header h1 {
@@ -171,6 +172,14 @@ button {
 .verdict h3 {
     margin: 0 0 5px 0;
     font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.verdict-icon {
+    vertical-align: middle;
 }
 
 .verdict p {
@@ -190,9 +199,42 @@ button {
     color: var(--phish-color);
 }
 
+.explanation-box {
+    line-height: 1.6;
+}
+
 .explanation-box h4 {
     color: var(--primary-color);
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.explanation-box #explanation-content {
+    margin-bottom: 20px;
+}
+
+.explanation-box #explanation-content > div {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.explanation-box #explanation-content strong {
+    color: var(--primary-color);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.explanation-box #explanation-content ul {
+    margin: 8px 0;
+    padding-left: 25px;
+    color: var(--text-color);
+}
+
+.explanation-box #explanation-content ul li {
+    margin-bottom: 6px;
 }
 
 .highlight-area {
